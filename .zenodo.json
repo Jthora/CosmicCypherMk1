@@ -1,0 +1,20 @@
+{
+  "title": "CosmicCypherMk1: Cypher of Cosmic Balance",
+  "version": "v1.0.0",
+  "description": "<p>The Cosmic Cypher Mk1 infographic (9 Sep 2018), released under the Creative Commons Zero (CC0 1.0) public-domain dedication as a defensive publication.</p><p>In this copy the sheet's lines that name a person are taken off; everything else is as drawn.</p>",
+  "license": "cc-zero",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Traña, Jordan (Jono Tho'ra)",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Jthora/CosmicCypherMk1/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
